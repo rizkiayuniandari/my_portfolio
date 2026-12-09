@@ -3,7 +3,7 @@ export const personal = {
   shortName: "Rizkia",
   email: "msyrizkiayuniandari1@gmail.com",
   phone: "+62 82248472562",
-  location: "Jakarta, Indonesia",
+  location: "Palembang, Indonesia",
   linkedin: "https://www.linkedin.com/in/rizkiayuniandari",
   instagram: "https://www.instagram.com/masayu_r/",
   whatsapp: "https://wa.me/6282248472562",
@@ -13,7 +13,7 @@ export const personal = {
 
 export const about = {
   summary:
-    "Frontend Developer experienced in designing and developing responsive website, including Iot monitoring dashboards, CRM platforms and company website. Skilled in Next.js, React.js, TypeScript, and REST API integration, with experience in real-time communication using MQTT and WebSocket. Collaborates closely with engineering teams throughout the design and development process, translating user and business requirements into functional, intuitive and user-centered digital solutions.",
+    "Frontend Developer experienced in designing and developing responsive website, including Iot monitoring dashboards, CRM platforms and company website. Experienced in developing web-based applications using Next.js, React.js, Typescript, and REST API integration, with basic knowledge of Phyton, JavaScript and MySQL databases. Familiar with application development workflow, CRUD operations, database management, debugging, and deployment. Experinced in collaborating with cross-functional engineering teams to develop solutions, resolve technical issues, and support application functionally.",
 };
 
 export const skills = {
