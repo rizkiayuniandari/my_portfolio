@@ -47,7 +47,7 @@ export const educations = [
     gpa: "3.90 / 4.00",
     thesis: "",
     points: [
-      "Designed 5+ UI mockups and prototypes, focusing on intuitive user experiences and responsive layouts.",
+      "Designed 5+ UI mockups and prototypes, focusing on usability and responsive interfaces.",
       "Developed 3+ web-based academic projects using HTML, CSS and JavaScript integrated with MySQL databases.",
       "Collaborated with a team of 5 members to complete 20+ academic projects, ensuring affective teamwork and project issues.",
     ],
