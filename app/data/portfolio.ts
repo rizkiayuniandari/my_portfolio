@@ -159,6 +159,10 @@ export const projects: Project[] = [
     collaboration: [],
     tech: ["UI/UX", "Figma", "Android"],
     image: "/projects/project-6/cover.png",
+    link: {
+      label: "View prototype",
+      url: "https://www.figma.com/proto/OyyAspBSvFDYtI3YdFOe4T/marketplace?node-id=1-57&p=f&t=qMhGnUkykMYDuaKG-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A57",
+    },
   },
   {
     slug: "serenepath",
@@ -191,6 +195,29 @@ export const projects: Project[] = [
     collaboration: ["Project team"],
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/projects/project-2/revou1.png",
+  },
+  {
+    slug: "alghuroba",
+    title: "Alghuroba Store",
+    category: "Freelance Project",
+    role: "Full-Stack Developer",
+    description:
+      "A company profile and product catalog website developed for Al Ghuroba Store, a family Muslim clothing store based in Palembang, Indonesia. The website provides store information, product catalog access, and direct links to WhatsApp, Shopee, Tokopedia, and Google Maps to help customers explore products and connect with the store.",
+    responsibilities: [
+      "Developed a responsive company profile and product catalog website using Next.js and React.",
+      "Built website sections to present store information, product categories, and business identity.",
+      "Implemented responsive layouts and optimized image presentation for desktop and mobile devices.",
+      "Integrated external links to WhatsApp, Shopee, Tokopedia, and Google Maps to simplify customer access to the store.",
+      "Configured the custom domain and deployed the website using Cloudflare Pages.",
+      "Configured SEO metadata, Open Graph, robots.txt, and sitemap.xml to support search engine visibility.",
+    ],
+    collaboration: ["UI/UX", "Store Owner"],
+    tech: ["Next.JS", "React", "TypeScript", "Cloudflare Pages", "Google Search Console"],
+    image: "/projects/project-8/alghuroba1.png",
+    link: {
+      label: "Visit website",
+      url: "https://alghurobastore.com/",
+    },
   },
 ];
 
