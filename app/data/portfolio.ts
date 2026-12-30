@@ -205,11 +205,11 @@ export const projects: Project[] = [
       "A company profile and product catalog website developed for Al Ghuroba Store, a family Muslim clothing store based in Palembang, Indonesia. The website provides store information, product catalog access, and direct links to WhatsApp, Shopee, Tokopedia, and Google Maps to help customers explore products and connect with the store.",
     responsibilities: [
       "Developed a responsive company profile and product catalog website using Next.js and React.",
-      "Built website sections to present store information, product categories, and business identity.",
       "Implemented responsive layouts and optimized image presentation for desktop and mobile devices.",
       "Integrated external links to WhatsApp, Shopee, Tokopedia, and Google Maps to simplify customer access to the store.",
       "Configured the custom domain and deployed the website using Cloudflare Pages.",
       "Configured SEO metadata, Open Graph, robots.txt, and sitemap.xml to support search engine visibility.",
+      "Implemented Meta Pixel integration to track page views, 30-second engagement, and user interactions with WhatsApp, Shopee, and Google Maps links.",
     ],
     collaboration: ["UI/UX", "Store Owner"],
     tech: ["Next.JS", "React", "TypeScript", "Cloudflare Pages", "Google Search Console"],
